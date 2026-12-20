@@ -34,7 +34,7 @@ I am especially interested in systems that stay understandable as they grow: exp
     </td>
     <td width="50%" valign="top">
       <h3>Nodus</h3>
-      <p><sub>Active development · Private</sub></p>
+      <p><sub>Active development · Public</sub></p>
       <p>A local-first desktop workspace that connects technical discussion to structured execution, with profile-backed runs, explicit approval boundaries and a visual canvas for project context.</p>
       <p><code>TypeScript</code> <code>React</code> <code>Electron</code> <code>Node.js</code> <code>Vitest</code></p>
     </td>
@@ -42,7 +42,7 @@ I am especially interested in systems that stay understandable as they grow: exp
   <tr>
     <td width="50%" valign="top">
       <h3>ProspectFlow</h3>
-      <p><sub>Active · Private</sub></p>
+      <p><sub>Active · Public</sub></p>
       <p>A B2B commercial-intelligence platform for company discovery, auditable opportunity scoring, background enrichment, CRM pipelines and proposal generation.</p>
       <p><code>TypeScript</code> <code>React</code> <code>Fastify</code> <code>PostgreSQL</code> <code>Redis</code> <code>BullMQ</code></p>
     </td>
